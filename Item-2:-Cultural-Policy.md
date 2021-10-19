@@ -5,8 +5,8 @@ We want this company to be thought of as one dedicated to making sure that all e
 Our company loves those who have a passion for learning practical skills and applying them. We also love those who work in a collaborative environment and consider all areas of the content pipeline, from video creation to community engagement, in their decision-making process and understand that there is no part of this pipeline that shouldn’t be valued highly. The company fears becoming another space of the internet where toxicity is allowed to take root both in the company and community, where decisions are made purely for the benefit of higher-ups or the company itself without due consideration of the effects this will have on the community or creative partners. We also fear becoming so large that proper collaborative efforts within the company and community become difficult to impossible which would cause us to miss good input from either source in favor of the momentum of what we have already done.
 
 # Summary of company's culture:
-## Respect
-## Quality of Information
-## Community
-## Collaboration
-## Innovation
+* Respect
+* Quality of Information
+* Community
+* Collaboration
+* Innovation
