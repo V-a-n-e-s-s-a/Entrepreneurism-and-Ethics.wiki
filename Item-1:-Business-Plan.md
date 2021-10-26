@@ -3,9 +3,15 @@
 
 # Long-Term Vision Statement
 ### 1. Goals:
-Our goal is to provide a community of people that have different backgrounds and levels of expertise with informative videos that allow them to learn from a variety of different do-it-yourself (DIY) subjects. Whether you are a beginner trying to learn the basics of a certain topic or an expert mastering their craft, we offer straightforward videos taught by accredited professionals.
+Our goal is to provide a community of people that have different backgrounds and levels of expertise with informative videos that allow them to learn from a variety of different do-it-yourself (DIY) subjects. Whether you are a beginner trying to learn the basics of a certain topic or an expert mastering their craft, we offer straightforward videos taught by accredited professionals. 
+
+<p align="center">   <img width="270" alt="github" src="https://user-images.githubusercontent.com/90715338/138931481-a9c22653-a708-46f3-bce4-539c31c40341.png"></p>
+
 ### 2. Idea:
 sfmsfmdmf
+
+<img width="146" alt="github2" src="https://user-images.githubusercontent.com/90715338/138933696-d82852d7-57f2-4c9b-821e-7f2c87986909.png">
+
 ### 3. Purpose, Values, and Mission:
 wkmkwmkmw
 
