@@ -22,12 +22,27 @@ wkmkwmkmw
 ### Funding Opportunities:
   * Angel investors
   * Sponsors such as The Home Depot
-### 3.  Co-development possibilities with other companies:
-dgndgjndgn
-### 4.  Special conferences, trade meetings where we present our product/service
-dfkmdfmdf
-### 5.  Give aways, hackathons, promotional deals, etc.
-kmkmkmmk
+### Co-development possibilities with other companies:
+  * Merchandise with YouTube or Pinterest
+  * Podcast where the accredited professionals who make our videos can share their DIY experiences and 
+    collaborate with other DIY YouTubers and companies.
+### Special conferences, trade meetings where we present our product/service
+  * An event where different companies come together. We create a video presenting our ideas and have our 
+    professionals display some DIYs at their own booths.
+### Giveaways, hackathons, promotional deals, etc.
+  * Giveaways:
+     * Merchandise
+     * Contests that give our viewers a chance to have free videos for 1-2 years
+     * Ask customers what kind of giveaways they would like
+     * Gift cards
+  * Hackathons 
+     * An event where our viewers come together to compete and create a product by the end of the event, such 
+       as a DIY that is similar to what we present in our videos.
+  * Promotional deals
+     * Free trial or subscription offered for our videos
+     * Limited time merchandise every so often
+     * Competitions where our customers get the chance to get a longer free trial every year or few months 
+       and no advertisements.
 
 # Teams
 fsdfndjfnjdnf
