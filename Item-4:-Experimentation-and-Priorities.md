@@ -1,7 +1,7 @@
 # Experimentation (to test OKRs of Strategy)
 
 OKR 1:
-Reach out to professionals to try out our new company and test it out email/ meet professionals in their line of work and ask if they are willing to make videos for our company (small)
+Reach out to professionals to try out our new company and test it out email/ meet professionals in their line of work and ask if they are willing to make videos for our company (small). Make weekly videos.
 
 OKR 2:
 start the buildup of our website create a website where user experience is easier and aesthetic. it should be easy to use and the functionality to be spot on.
