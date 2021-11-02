@@ -9,4 +9,4 @@ Make social media accounts (instagram, twitter, tiktok etc.)get the younger gene
 
 # Priorities
 
-We will test the getting professionals to make short videos to have someone with a good background and experience teaching people to join. we will reach out to organizations/ businesses to make a short video to start the. process of having people joining our team.
+We will test the getting professionals to make short videos to have someone with a good background and experience teaching people to join. we will reach out to organizations/ businesses to make a short video to start the process of having people joining our team.
