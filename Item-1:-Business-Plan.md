@@ -48,6 +48,7 @@ wkmkwmkmw
  <p align="center"> Vanessa Rodriguez </p>
 Vanessa Rodriguez is a Cal State East Bay student majoring in Computer Science. She is expected to graduate with a bachelors degree in 2024. Vanessa also serves as co-founder and director of Skill Build, ensuring the company's prosperity and productivity. The goal is to provide viewers with credible videos that inspire them to learn, be creative, and destress. Vanessa is dedicated to creating an industry where anyone can grow their skills and knowledge. Vanessa is a problem solver and strives to find solutions to any problems when necessary. She aims to meet deadlines and ensures that customers receive the service that they deserve. Vanessa enjoys connecting with her viewers through Skill Build's social media platforms, such as YouTube.
 
+
 <p align="center"> Jameson Miller </p> 
 Jameson Miller is a computer science student at CSU East Bay, expecting to graduate with a degree in such in the spring. He has had a long standing passion for culture, philosophy, and history which informs his decisions in his role as the officer in charge of the company culture. They have taken classes in anthropology, sociology, psychology, history, as well as philosophy and ethics. Having viewed the various scandals involving minority groups in the computer science industry, Jameson has taken special interest in making sure those groups are adequately supported in the policy decisions made.
 
