@@ -71,7 +71,12 @@ Samir Macias is a computer science student who was born and raised in the Bay Ar
 Yasamin Hakimi is an existing computer science student at Cal State East Bay. Yasamin is expected to graduate in the year 2023. Yasamin is a chief development officer of skill Build. Yasamin has a passion for front end UX, UI design, and handling the essentials that users will be using and interacting with. Yasamin is a creative individual and enjoys creating an experience for users that is effective and aesthetic.
 
 # Strategy
-fsdfdsfsf
+
+One case study of the closest potential competitor is Masterclass' ability to attract viewers and strategies for growing a successful empire. We learned that a clever way to attract viewers is through ads, key words in search engines, and having content that is short and concise to maintain our users' interests. These important points will maximize the company's potential for the future. Advertisements are everywhere such as social media, YouTube, and other social media platforms. This is a good way of spreading the word of what our company is about. Key words in search engines allow internet surfers to come across our company by typing in something that is related to our content. Making sure that our content is quick to look at will attract more viewers. Creating a blog with a quick summary and main points will cause viewers to come across our YouTube videos so that we gain more views. Thus, we grow our company to be as good as or more successful than Masterclass.
+
+<p align="center">
+<img width="573" alt="OKR" src="https://user-images.githubusercontent.com/90715338/140973723-12ff9520-bcfd-4571-85d1-014b4a619be3.png"></p>
+
 
 # Slogan
 ## _**Enlightening the minds of learners**_
