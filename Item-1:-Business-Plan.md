@@ -1,5 +1,5 @@
 # Company Name
-**_Skill Build_**
+## **_Skill Build_**
 
 # Long-Term Vision Statement
 ### 1. Goals:
@@ -13,9 +13,10 @@ Our idea came from YouTube videos that gave invalid information for their viewer
 <img width="146" alt="github2" src="https://user-images.githubusercontent.com/90715338/138933696-d82852d7-57f2-4c9b-821e-7f2c87986909.png">
 
 ### 3. Purpose, Values, and Mission:
-wkmkwmkmw
+The purpose for the company is to provide informative content that inspires our users. Whether viewers are confused on how to fix something or want to learn the basics of a certain craft, our content is accessible to everyone. We understand that our users will use our platform to find explanations for any issues or concerns they have about different subjects. Our videos are dedicated to present our viewers with legitimate advice created by our accredited experts. We provide loyalty to our users by giving them original content that they can enjoy and content they might like based on their interests. Our mission is to give our customers the satisfaction they deserve from learning something new and allow them to make new discoveries about themselves and their passions.
 
-# External opportunities that exist
+# External opportunities that exist. 
+
 ### Co-marketing:
   * YouTube advertises our company
   * Pinterest is a place where our users upload pictures of their creations
@@ -73,5 +74,5 @@ Yasamin Hakimi is an existing computer science student at Cal State East Bay. Ya
 fsdfdsfsf
 
 # Slogan
-_**Enlightening the minds of learners**_
+## _**Enlightening the minds of learners**_
 
