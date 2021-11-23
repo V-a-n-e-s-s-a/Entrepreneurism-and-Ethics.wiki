@@ -4,7 +4,7 @@ We wish to give everyone an opportunity to learn new skills and or further their
 ### Providing high-quality content from professionals at a competitive price:
 We want to make sure that everything our customers are paying for is worth their hard-earned money. The individuals who are showcasing their skills in these videos are experts in those respective fields. They have years of experience and have much knowledge for those who are seeking to learn. We strive to provide high-quality educational videos that can start and or enhance careers.
 ### Provide 21st century needed skills:
-We wish to give opportunities to less fortunate individuals, who are willing to learn. Many jobs are being replaced by robotics and AI. We wish to provide stills that are need needed in the 21st century. These skills are used in all sorts of industries throughout the country, many of which have a high demand for those jobs.
+We wish to give opportunities to less fortunate individuals, who are willing to learn. Many jobs are being replaced by robotics and AI. We wish to provide skills that are need needed in the 21st century. These skills are used in all sorts of industries throughout the country, many of which have a high demand for those jobs.
 ### No discrimination and harassment:
 Our company strives to create a workplace where everyone can be who they are without the fear of discrimination and harassment. Any form of harassment can and will lead to disciplinary actions and even potential termination.
 ### Privacy Protection:
